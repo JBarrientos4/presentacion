@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía - Equipo Código NULL</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+        }
+        .font-code {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased p-4 md:p-8">
+
+    <!-- Contenedor Principal -->
+    <div class="max-w-5xl mx-auto rounded-3xl shadow-2xl overflow-hidden bg-slate-50 border border-slate-200">
+        
+        <!-- HEADER / HERO SECTION -->
+        <header class="bg-slate-900 relative overflow-hidden px-8 py-16 text-center">
+            <!-- Patrón de fondo abstracto -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#38bdf8 2px, transparent 2px); background-size: 30px 30px;"></div>
+            
+            <div class="relative z-10 flex flex-col items-center">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-slate-800 border border-slate-700 text-sky-400 text-xs font-semibold tracking-wider mb-6 uppercase">
+                    Universidad Continental • Ingeniería de Sistemas e Informática
+                </div>
+                
+                <h2 class="text-slate-400 text-lg font-medium mb-2 tracking-widest uppercase">Diseño de Software</h2>
+                
+                <h1 class="text-5xl md:text-7xl font-code text-white mb-6 drop-shadow-lg">
+                    <span class="text-sky-500">&lt;</span>Código <span class="text-indigo-400">NULL</span><span class="text-sky-500">/&gt;</span>
+                </h1>
+                
+                <p class="text-slate-300 max-w-2xl mx-auto text-lg leading-relaxed">
+                    Presentación oficial del equipo de trabajo. Integrando conocimientos, habilidades y actitudes para alcanzar objetivos comunes en nuestra formación profesional.
+                </p>
+            </div>
+            
+            <!-- Separador SVG -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none rotate-180">
+                <svg class="relative block w-full h-[50px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="fill-slate-50"></path>
+                </svg>
+            </div>
+        </header>
+
+        <!-- SECCIÓN: LOS INTEGRANTES -->
+        <section class="px-8 py-12">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-slate-800 mb-4 inline-flex items-center gap-3">
+                    <i data-lucide="users" class="text-indigo-600 w-8 h-8"></i>
+                    Integrantes del Equipo
+                </h3>
+                <p class="text-slate-600 max-w-2xl mx-auto">
+                    Trabajamos de manera coordinada para cumplir con las actividades asignadas. Cada integrante cumple un rol vital para un trabajo eficiente y ordenado.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Integrante 1 -->
+                <div class="glass-card rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-indigo-300 transition-all duration-300 group flex items-start gap-5">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jimmy&backgroundColor=b6e3f4" alt="Avatar de Jimmy" class="w-20 h-20 rounded-full border-4 border-white shadow-sm group-hover:scale-105 transition-transform">
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Jimmy Barrientos Marquez</h4>
+                        <div class="flex items-center gap-2 text-indigo-600 font-medium text-sm my-1">
+                            <i data-lucide="lightbulb" class="w-4 h-4"></i> Líder de Coordinación
+                        </div>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Participa activamente en la organización del equipo, aportando ideas y liderando la coordinación general de todas las actividades.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Integrante 2 -->
+                <div class="glass-card rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-sky-300 transition-all duration-300 group flex items-start gap-5">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Juan&backgroundColor=c0aede" alt="Avatar de Juan" class="w-20 h-20 rounded-full border-4 border-white shadow-sm group-hover:scale-105 transition-transform">
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Juan Gustavo Segura</h4>
+                        <div class="flex items-center gap-2 text-sky-600 font-medium text-sm my-1">
+                            <i data-lucide="calendar-check" class="w-4 h-4"></i> Planificación y Ejecución
+                        </div>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Apoya fuertemente en la planificación y ejecución de tareas, contribuyendo de manera constante con soluciones prácticas e innovadoras.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Integrante 3 -->
+                <div class="glass-card rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-emerald-300 transition-all duration-300 group flex items-start gap-5">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Pedro&backgroundColor=ffdfbf" alt="Avatar de Pedro" class="w-20 h-20 rounded-full border-4 border-white shadow-sm group-hover:scale-105 transition-transform">
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Pedro Gonzalo Enríquez</h4>
+                        <div class="flex items-center gap-2 text-emerald-600 font-medium text-sm my-1">
+                            <i data-lucide="code-2" class="w-4 h-4"></i> Desarrollo Técnico
+                        </div>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Especialista encargado del desarrollo técnico del proyecto y brinda soporte continuo en la implementación de actividades.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Integrante 4 -->
+                <div class="glass-card rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-amber-300 transition-all duration-300 group flex items-start gap-5">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Josemir&backgroundColor=ffd5dc" alt="Avatar de Josemir" class="w-20 h-20 rounded-full border-4 border-white shadow-sm group-hover:scale-105 transition-transform">
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Josemir Ortiz Carbajal</h4>
+                        <div class="flex items-center gap-2 text-amber-600 font-medium text-sm my-1">
+                            <i data-lucide="clipboard-list" class="w-4 h-4"></i> Revisión y Presentación
+                        </div>
+                        <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                            Colabora minuciosamente en la revisión, organización de la información y garantiza una excelente presentación de los resultados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: CONCLUSIONES Y SUGERENCIAS -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-0 border-t border-slate-200">
+            <!-- Conclusiones -->
+            <div class="bg-indigo-50 p-10">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="bg-indigo-600 p-2 rounded-lg">
+                        <i data-lucide="target" class="text-white w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-indigo-900">Conclusiones</h3>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-indigo-600 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span class="text-slate-700">El equipo presenta una <strong>adecuada organización y compromiso</strong>, permitiendo desarrollar las actividades de manera eficiente.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-indigo-600 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span class="text-slate-700">El trabajo colaborativo <strong>fortalece las habilidades individuales y grupales</strong>, contribuyendo a una mejor formación académica.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="check-circle-2" class="text-indigo-600 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span class="text-slate-700">La comunicación constante es el pilar que facilita nuestra <strong>distribución de tareas</strong>.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Sugerencias -->
+            <div class="bg-white p-10">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="bg-sky-500 p-2 rounded-lg">
+                        <i data-lucide="zap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-800">Sugerencias para el Éxito</h3>
+                </div>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="flex items-center gap-4 bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm"><i data-lucide="message-square" class="w-5 h-5 text-sky-500"></i></div>
+                        <p class="text-sm font-medium text-slate-700">Mantener comunicación constante</p>
+                    </div>
+                    <div class="flex items-center gap-4 bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm"><i data-lucide="user-cog" class="w-5 h-5 text-sky-500"></i></div>
+                        <p class="text-sm font-medium text-slate-700">Establecer roles claros dentro del equipo</p>
+                    </div>
+                    <div class="flex items-center gap-4 bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm"><i data-lucide="clock" class="w-5 h-5 text-sky-500"></i></div>
+                        <p class="text-sm font-medium text-slate-700">Cumplir rigurosamente con los tiempos establecidos</p>
+                    </div>
+                    <div class="flex items-center gap-4 bg-slate-50 p-3 rounded-xl border border-slate-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm"><i data-lucide="heart-handshake" class="w-5 h-5 text-sky-500"></i></div>
+                        <p class="text-sm font-medium text-slate-700">Fomentar la responsabilidad y el apoyo mutuo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-slate-900 text-slate-400 p-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                    <span><strong>Docente:</strong> Hugo Espetia Huamanga</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    <span>Cusco - Perú</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span>25 de Marzo, 2026</span>
+                </div>
+            </div>
+            <div class="mt-6 pt-6 border-t border-slate-800 text-center text-xs opacity-60">
+                "Año de la Esperanza y el Fortalecimiento de la Democracia"
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Inicializar iconos -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
